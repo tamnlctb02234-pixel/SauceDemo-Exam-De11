@@ -1,0 +1,57 @@
+[
+  {
+    "CaseName": "StandardUser_InventoryImages_AllUnique",
+    "ScenarioType": "InventoryImages",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "ExpectBug": false
+  },
+  {
+    "CaseName": "ProblemUser_InventoryImages_Duplicate404",
+    "ScenarioType": "InventoryImages",
+    "Username": "problem_user",
+    "Password": "secret_sauce",
+    "ExpectBug": true
+  },
+  {
+    "CaseName": "StandardUser_CartRemove_Success",
+    "ScenarioType": "CartRemove",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "ExpectBug": false
+  },
+  {
+    "CaseName": "ProblemUser_CartRemove_BlockedOnInventory",
+    "ScenarioType": "CartRemove",
+    "Username": "problem_user",
+    "Password": "secret_sauce",
+    "ExpectBug": true
+  },
+  {
+    "CaseName": "VisualUser_CartRemove_Success",
+    "ScenarioType": "CartRemove",
+    "Username": "visual_user",
+    "Password": "secret_sauce",
+    "ExpectBug": false
+  },
+  {
+    "CaseName": "VisualUser_CheckoutLastName_Success",
+    "ScenarioType": "CheckoutLastName",
+    "Username": "visual_user",
+    "Password": "secret_sauce",
+    "ExpectBug": false,
+    "FirstName": "Tran",
+    "LastName": "Binh",
+    "PostalCode": "100000"
+  },
+  {
+    "CaseName": "ProblemUser_CheckoutLastName_FailsToPersist",
+    "ScenarioType": "CheckoutLastName",
+    "Username": "problem_user",
+    "Password": "secret_sauce",
+    "ExpectBug": true,
+    "FirstName": "Tran",
+    "LastName": "Binh",
+    "PostalCode": "100000"
+  }
+]
